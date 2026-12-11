@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#321039">
+    <title>Dress Caring - My Dress Rotation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <div class="brand">
+        <div class="brand-icon">♧</div>
+        <div>
+            <h2>Dress Caring</h2>
+            <p>My Dress Rotation</p>
+        </div>
+    </div>
+
+    <div class="profile">♙</div>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <div>
+            <h2>Hi Yogesh 👋</h2>
+            <p>Here is your dress overview</p>
+        </div>
+        <div class="date" id="currentDate"></div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card purple">
+            <span>♧</span>
+            <div>
+                <h2 id="totalDresses">20</h2>
+                <p>Total Dresses</p>
+            </div>
+        </div>
+
+        <div class="stat-card green">
+            <span>▣</span>
+            <div>
+                <h2 id="wornCount">0</h2>
+                <p>Dresses Worn</p>
+            </div>
+        </div>
+
+        <div class="stat-card gold">
+            <span>⟳</span>
+            <div>
+                <h2 id="progress">0%</h2>
+                <p>Rotation Progress</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="today-card">
+        <div class="today-image" id="todayImage">👔</div>
+
+        <div class="today-info">
+            <p class="today-label">Today's Dress</p>
+            <h2 id="todayName">Select a dress</h2>
+            <p id="todayNumber">Your next outfit</p>
+            <button class="wear-btn" id="wearBtn">✓ Wear Today</button>
+        </div>
+    </section>
+
+    <section class="rotation-section">
+        <h3>Rotation Mode</h3>
+
+        <div class="rotation-controls">
+            <button class="mode-btn active" id="autoBtn">
+                ⟳ Automatic
+            </button>
+            <button class="mode-btn" id="manualBtn">
+                ☝ Manual
+            </button>
+        </div>
+    </section>
+
+    <section class="dresses-section" id="dresses">
+        <div class="section-heading">
+            <h2>My Dresses (<span id="dressHeadingCount">20</span>)</h2>
+            <button class="add-btn" id="addBtn">+ Add Dress</button>
+        </div>
+
+        <div class="dress-grid" id="dressGrid"></div>
+    </section>
+
+    <section class="history-stats">
+
+        <div class="panel" id="history">
+            <h3>◷ Usage History</h3>
+            <div id="historyList"></div>
+        </div>
+
+        <div class="panel" id="statistics">
+            <h3>▥ Statistics</h3>
+            <div class="stat-row">
+                <span>👔</span>
+                <strong id="statWorn">0</strong>
+                <p>Dresses Worn</p>
+            </div>
+            <div class="stat-row">
+                <span>⟳</span>
+                <strong id="statProgress">0%</strong>
+                <p>Rotation Progress</p>
+            </div>
+            <div class="stat-row">
+                <span>▣</span>
+                <strong id="remaining">20</strong>
+                <p>Dresses Remaining</p>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<nav class="bottom-nav">
+    <a href="#" class="nav-item active" data-section="home">
+        <span>⌂</span>Home
+    </a>
+    <a href="#dresses" class="nav-item" data-section="dresses">
+        <span>▦</span>My Dresses
+    </a>
+    <a href="#rotation" class="nav-item" data-section="rotation">
+        <span>⟳</span>Rotation
+    </a>
+    <a href="#history" class="nav-item" data-section="history">
+        <span>◷</span>History
+    </a>
+</nav>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
